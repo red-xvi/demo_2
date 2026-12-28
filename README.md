@@ -2,6 +2,6 @@
 
 last one failed, miserably that i had to delete and start afresh
 
-## maybe this is the master branch
+## maybe this is the sub branch
 hello
 world
